@@ -1,0 +1,21 @@
+# Systeme et IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Dependances et builds
+node_modules/
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets et environnements
+.env
+.env.*
+*.local
